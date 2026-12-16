@@ -1,5 +1,9 @@
 # Twelve Move Pattern Renumber
 
+## 🤖 AI利用について：このプロジェクトはAIを使って作成しました...このREADMEまで！
+
+**このプロジェクトのプログラムおよびドキュメントは、OpenAIのChatGPTを利用して作成・編集しています。** コードの設計・実装にはChatGPTを活用しました。仕様の提示、動作確認、修正指示、および成果物を採用する最終判断はプロジェクト作者が行っています。
+
 ## 日本語
 
 「Twelve Move Pattern Renumber」は、12桁の数字列から十二手紋を生成するプログラムと、入力された紋を再現できる12桁の数字列を探索するプログラムです。
@@ -84,6 +88,11 @@ python3 twelve_move_renumber.py pattern.txt --node-limit 20000000
 ---
 
 ## English
+
+## AI Disclosure
+
+**This project’s source code and documentation were created and edited with the assistance of OpenAI’s ChatGPT.** ChatGPT was used for code design and implementation. The project maintainer provided the specifications, performed testing, directed revisions, and made the final decisions about the results.
+
 
 **Twelve Move Pattern Renumber** contains a pattern generator that creates a Twelve Move Pattern from a 12-digit sequence, and a reverse solver that searches for a 12-digit sequence capable of reproducing a given pattern.
 
